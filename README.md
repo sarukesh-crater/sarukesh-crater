@@ -129,7 +129,7 @@ class SarukeshMurugesan:
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=sarukesh-crater&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github-profile-trophy-unserori.vercel.app/)
+[![trophy](https://github-profile-trophy-unserori.vercel.app/?username=sarukesh-crater&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github-profile-trophy-unserori.vercel.app/)
 
 </div>
 
